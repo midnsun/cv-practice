@@ -216,5 +216,3 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-/ZagriadskovMA/2_ImageClassification/dataset
-/ZagriadskovMA/3_ObjectDetecting/data/car_detection_dataset
